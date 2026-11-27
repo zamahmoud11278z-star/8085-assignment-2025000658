@@ -2,9 +2,9 @@
 # Intel 8085 Assembly Language Assignment
 
 ## Student Information
-- Name: ali khalil ali
-- Student ID: 2025003671
-- Section: 6 
+- Name: mahmoud mohamed
+- Student ID: 2025000658
+- Section: 1
 
 ## Assignment Files
 1. q1_add_carry.asm - 8-Bit Addition with Carry
