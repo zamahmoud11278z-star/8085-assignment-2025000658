@@ -1,7 +1,7 @@
 
-; Name: ALI khalil ali
-; Student ID: 2025003671
-; Section: 6
+; Name: mahmoud mohamed
+; Student ID: 2025000658
+; Section: 1
 ; Question: Q3 - Count Even and Odd Numbers
 
 LDA 2500H
